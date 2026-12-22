@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset password — StillMind</title><meta name="description" content="Reset your StillMind password with a 6-digit code."><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☾</text></svg>"></head>
+<body data-page="forgot"><div id="siteHeader"></div><main><section class="section"><div class="wrap"><div class="card auth-box">
+<p class="eyebrow">Password reset</p><h1 style="font-size:2rem">Forgot your password?</h1>
+<p class="muted">Enter your account email and we will send a 6-digit reset code.</p>
+<form id="forgotForm" novalidate>
+<div class="field"><label for="foEmail">Email</label><input id="foEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div id="resetStep" style="display:none">
+<p class="hint" id="codeNote"></p>
+<div class="field"><label for="foCode">6-digit code</label><input id="foCode" inputmode="numeric" placeholder="123456"></div>
+<div class="field"><label for="foPw">New password</label><input id="foPw" type="password" autocomplete="new-password" placeholder="At least 8 characters"></div>
+<div class="field"><label for="foPw2">Confirm new password</label><input id="foPw2" type="password" autocomplete="new-password" placeholder="Repeat it"></div>
+</div>
+<p class="hint" id="authError" style="color:var(--red)"></p>
+<button class="btn" style="width:100%" type="submit">Continue</button></form>
+<p class="muted small mt">Remembered it? <a href="login.html">Back to log in</a></p></div></div></section></main><div id="siteFooter"></div><script src="app.js"></script></body></html>
